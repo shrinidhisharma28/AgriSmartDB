@@ -1,0 +1,63 @@
+.btn{
+
+    padding:10px 18px;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    transition:0.2s;
+
+}
+
+.btn:hover{
+
+    opacity:0.9;
+
+}
+
+.btn:disabled{
+
+    opacity:0.5;
+
+    cursor:not-allowed;
+
+}
+
+.btn-primary{
+
+    background:#2E7D32;
+
+    color:white;
+
+}
+
+.btn-secondary{
+
+    background:#1976D2;
+
+    color:white;
+
+}
+
+.btn-danger{
+
+    background:#D32F2F;
+
+    color:white;
+
+}
+
+.btn-warning{
+
+    background:#F57C00;
+
+    color:white;
+
+}

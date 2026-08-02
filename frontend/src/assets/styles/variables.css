@@ -1,0 +1,49 @@
+:root {
+
+    /* Primary Colors */
+
+    --primary-color: #2E7D32;
+    --primary-light: #4CAF50;
+    --primary-dark: #1B5E20;
+
+    /* Accent */
+
+    --accent-color: #FFC107;
+
+    /* Background */
+
+    --background-color: #F5F7FA;
+    --surface-color: #FFFFFF;
+
+    /* Sidebar */
+
+    --sidebar-color: #1E293B;
+    --sidebar-hover: #334155;
+
+    /* Text */
+
+    --text-primary: #1F2937;
+    --text-secondary: #6B7280;
+
+    /* Borders */
+
+    --border-color: #E5E7EB;
+
+    /* Status */
+
+    --success-color: #22C55E;
+    --warning-color: #F59E0B;
+    --danger-color: #EF4444;
+    --info-color: #3B82F6;
+
+    /* Shadows */
+
+    --shadow-light: 0 2px 8px rgba(0,0,0,0.08);
+
+    --shadow-medium: 0 4px 16px rgba(0,0,0,0.12);
+
+    /* Radius */
+
+    --border-radius: 10px;
+
+}

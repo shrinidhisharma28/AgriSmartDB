@@ -1,0 +1,181 @@
+.register-page{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(135deg,#2e7d32,#1b5e20);
+
+    padding:20px;
+
+}
+
+.register-card{
+
+    width:430px;
+
+    background:white;
+
+    border-radius:12px;
+
+    padding:40px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+
+}
+
+.register-card h1{
+
+    margin:0;
+
+    text-align:center;
+
+    color:#2e7d32;
+
+}
+
+.register-card p{
+
+    text-align:center;
+
+    color:#666;
+
+    margin:10px 0 30px;
+
+}
+
+.register-card form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+}
+
+.register-card input,
+
+.register-card select{
+
+    padding:14px;
+
+    border:1px solid #ccc;
+
+    border-radius:8px;
+
+    font-size:15px;
+
+    outline:none;
+
+}
+
+.register-card input:focus,
+
+.register-card select:focus{
+
+    border-color:#2e7d32;
+
+}
+
+.register-card button[type="submit"]{
+
+    padding:14px;
+
+    background:#2e7d32;
+
+    color:white;
+
+    border:none;
+
+    border-radius:8px;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+}
+
+.register-card button[type="submit"]:hover{
+
+    background:#1b5e20;
+
+}
+
+.register-card button:disabled{
+
+    background:#999;
+
+    cursor:not-allowed;
+
+}
+
+.register-error{
+
+    background:#ffebee;
+
+    color:#c62828;
+
+    border:1px solid #ef9a9a;
+
+    border-radius:8px;
+
+    padding:12px;
+
+    margin-bottom:15px;
+
+}
+
+.register-success{
+
+    background:#e8f5e9;
+
+    color:#2e7d32;
+
+    border:1px solid #81c784;
+
+    border-radius:8px;
+
+    padding:12px;
+
+    margin-bottom:15px;
+
+}
+
+.register-footer{
+
+    margin-top:25px;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:8px;
+
+}
+
+.login-link{
+
+    background:none;
+
+    border:none;
+
+    color:#2e7d32;
+
+    cursor:pointer;
+
+    font-weight:bold;
+
+}
+
+.login-link:hover{
+
+    text-decoration:underline;
+
+}

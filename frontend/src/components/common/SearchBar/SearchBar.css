@@ -1,0 +1,23 @@
+.search-bar{
+
+    width:320px;
+
+    padding:10px 15px;
+
+    border:1px solid #ccc;
+
+    border-radius:8px;
+
+    outline:none;
+
+    font-size:14px;
+
+}
+
+.search-bar:focus{
+
+    border-color:#2E7D32;
+
+    box-shadow:0 0 0 2px rgba(46,125,50,0.15);
+
+}

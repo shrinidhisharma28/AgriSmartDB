@@ -1,0 +1,29 @@
+.fertilizer-page{
+
+    width:100%;
+
+}
+
+.fertilizer-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+}
+
+.fertilizer-toolbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+}
